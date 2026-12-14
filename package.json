@@ -12,11 +12,11 @@
     "type-check": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@iconify/vue": "^5.0.3",
-    "@vueuse/core": "^15.0.0",
+    "@iconify/vue": "^5.0.6",
+    "@vueuse/core": "^15.1.0",
     "three": "^0.187.0",
-    "vue": "3.5.44",
-    "vue-router": "5.7.0"
+    "vue": "3.5.47",
+    "vue-router": "5.7.1"
   },
   "devDependencies": {
     "@mr-hope/tsconfig": "0.0.4",
