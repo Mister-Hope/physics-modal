@@ -198,8 +198,8 @@ importers:
         specifier: 3.5.47
         version: 3.5.47(typescript@6.0.3)
       vue-router:
-        specifier: 5.7.1
-        version: 5.7.1(@vue/compiler-sfc@3.5.47)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
+        specifier: 5.7.6
+        version: 5.7.6(@vue/compiler-sfc@3.5.47)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3))
     devDependencies:
       '@mr-hope/tsconfig':
         specifier: 0.0.4
@@ -1135,10 +1135,6 @@ packages:
   muggle-string@0.4.1:
     resolution: {integrity: sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==}
 
-  muggle-string@1.0.6:
-    resolution: {integrity: sha512-kB/+YLCZXJP3ippQ1c3NG376og/Qz+pfojyYHKFQYf+2b43HJwGDy9tEY3HQfeAcrwqiuYg/Oe1ICQeNSviDTw==}
-    engines: {node: '>=12'}
-
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
@@ -1403,14 +1399,14 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-router@5.7.1:
-    resolution: {integrity: sha512-D1kuSYLISxtBVeS+DZUqImvmuNHJdzI8vUCvfbKb5OhzHxmthYyM8ETDTMoHNhKUukUuNlY14nezAsJcDRAnyA==}
+  vue-router@5.7.6:
+    resolution: {integrity: sha512-bOdyiLOAwf+f5Kzr65M3Ab72mNpLc1mSrS0G+Bq0isu0wxK8D4aYVQLW/jac1s5NRn0+nEYwqEH66PTEWxpu2g==}
     peerDependencies:
       '@pinia/colada': ^2.0.2
-      '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0
+      '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
       pinia: ^3.0.4 || ^4.0.2
       vite: ^7.3.0 || ^8.0.0
-      vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0
+      vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
     peerDependenciesMeta:
       '@pinia/colada':
         optional: true
@@ -2103,8 +2099,6 @@ snapshots:
 
   muggle-string@0.4.1: {}
 
-  muggle-string@1.0.6: {}
-
   nanoid@3.3.20: {}
 
   napi-windows-process-start-time@0.1.0:
@@ -2316,7 +2310,7 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)):
+  vue-router@5.7.6(@vue/compiler-sfc@3.5.47)(rolldown@1.5.1)(vite@8.4.4(@types/node@24.19.5)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
@@ -2326,7 +2320,6 @@ snapshots:
       local-pkg: 2.0.0
       magic-string: 1.4.5
       mlly: 1.8.2
-      muggle-string: 1.0.6
       nostics: 1.4.0
       pathe: 2.0.3
       picomatch: 4.0.7
