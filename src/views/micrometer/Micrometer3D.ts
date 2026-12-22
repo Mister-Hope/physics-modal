@@ -505,8 +505,8 @@ export class Micrometer3D {
   /**
    * Sets reading value (0 - 25 mm).
    *
-   * @param millimeters The target reading in millimeters.
-   * @param animate Whether to animate to the target.
+   * @param millimeters - The target reading in millimeters.
+   * @param animate - Whether to animate to the target.
    */
   setReading(millimeters: number, animate: boolean = false): void {
     const maxReading = this.sampleSize > 0 ? this.sampleSize : 25;
@@ -532,7 +532,7 @@ export class Micrometer3D {
   /**
    * Updates physical 3D mesh transforms for given reading in millimeters.
    *
-   * @param millimeters The reading used to position the meshes.
+   * @param millimeters - The reading used to position the meshes.
    */
   private update3DState(millimeters: number): void {
     // 1. Thimble linear position along X:
@@ -559,7 +559,7 @@ export class Micrometer3D {
   /**
    * Inserts or removes a standard physical sample object to measure.
    *
-   * @param sample The sample to display, or null to remove it.
+   * @param sample - The sample to display, or null to remove it.
    */
   setSampleObject(sample: SampleObject | null): void {
     if (this.sampleMesh) {
@@ -595,7 +595,7 @@ export class Micrometer3D {
   /**
    * Sets a preset camera position for the classroom demonstration.
    *
-   * @param preset The camera preset to activate.
+   * @param preset - The camera preset to activate.
    */
   setViewPreset(preset: ViewPreset): void {
     const duration = 800;

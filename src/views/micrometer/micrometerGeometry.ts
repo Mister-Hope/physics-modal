@@ -21,7 +21,7 @@ export interface ThimbleBevelGeometryOptions {
 /**
  * Creates the fixed sleeve geometry and maps its texture to physical millimeters.
  *
- * @param options Geometry dimensions and texture scale mapping.
+ * @param options - Geometry dimensions and texture scale mapping.
  * @returns The generated sleeve geometry.
  */
 export const createCustomSleeveGeometry = (options: SleeveGeometryOptions): BufferGeometry => {
@@ -73,7 +73,7 @@ export const createCustomSleeveGeometry = (options: SleeveGeometryOptions): Buff
 /**
  * Creates the tapered thimble bevel geometry.
  *
- * @param options The two radii and bevel length.
+ * @param options - The two radii and bevel length.
  * @returns The generated thimble bevel geometry.
  */
 export const createCustomThimbleBevelGeometry = (

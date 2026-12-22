@@ -6,9 +6,7 @@ defineProps<{
   showReading: boolean;
 }>();
 
-const emit = defineEmits<{
-  (e: "update:showReading", val: boolean): void;
-}>();
+const emit = defineEmits<(e: "update:showReading", val: boolean) => void>();
 </script>
 
 <template>

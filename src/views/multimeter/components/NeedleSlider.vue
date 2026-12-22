@@ -3,9 +3,7 @@ const { modelValue } = defineProps<{
   modelValue: number;
 }>();
 
-const emit = defineEmits<{
-  (e: "update:modelValue", val: number): void;
-}>();
+const emit = defineEmits<(e: "update:modelValue", val: number) => void>();
 
 const onInput = (event: Event): void => {
   const target = event.target as HTMLInputElement;
