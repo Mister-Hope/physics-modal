@@ -3,3 +3,9 @@ virtualStoreType: global
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 720
 trustPolicyExcludePrune: true
+
+minimumReleaseAgeExclude:
+  - "@oxfmt/*"
+  - "@oxlint/*"
+  - oxfmt
+  - oxlint
