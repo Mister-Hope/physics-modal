@@ -8,9 +8,7 @@ const { modelValue } = defineProps<{
   modelValue: Gear;
 }>();
 
-const emit = defineEmits<{
-  (e: "update:modelValue", gear: Gear): void;
-}>();
+const emit = defineEmits<(e: "update:modelValue", gear: Gear) => void>();
 
 const selectGear = (gear: Gear): void => {
   emit("update:modelValue", gear);
