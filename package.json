@@ -9,36 +9,37 @@
     "lint": "oxlint --fix && oxfmt",
     "lint:check": "oxlint && oxfmt --check",
     "preview": "vite preview",
-    "type-check": "vue-tsc --noEmit"
+    "type-check": "tsc --noEmit --runExternalCode"
   },
   "dependencies": {
     "@iconify/vue": "^5.0.6",
     "@vueuse/core": "^15.1.0",
     "three": "^0.188.0",
     "vue": "3.5.48",
-    "vue-router": "5.7.6"
+    "vue-router": "5.7.7"
   },
   "devDependencies": {
     "@mr-hope/tsconfig": "0.0.4",
     "@tailwindcss/vite": "4.3.5",
     "@types/node": "24.19.5",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@vitejs/plugin-vue": "6.1.2",
+    "@vue/content-mapper": "4.0.0-alpha.20",
     "mathjax": "4.1.3",
     "oxc-config-hope": "0.3.16",
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3",
+    "tsrs": "^7.1.0",
+    "typescript": "7.1.2",
     "vite": "8.4.6",
-    "vite-plugin-static-copy": "4.1.1",
-    "vue-tsc": "3.4.5"
+    "vite-plugin-static-copy": "4.1.1"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "onFail": "download"
     },
     "runtime": {
