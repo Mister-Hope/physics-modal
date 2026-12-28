@@ -1,3 +1,5 @@
 {
-  "cSpell.words": ["mathjax", "phong", "raycaster"]
+  "cSpell.words": ["mathjax", "phong", "raycaster"],
+  "js/ts.contentMappers.enabled": true,
+  "js/ts.tsdk.path": "node_modules/typescript/lib"
 }

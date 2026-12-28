@@ -1,4 +1,14 @@
+import path from "node:path";
+
 import { defineHopeConfig } from "oxc-config-hope/oxlint";
+
+// tsgolint 的 TS7 后端尚未内置 contentMappers 支持：显式改用 tsrs 后端，并允许运行外部代码。
+process.env.OXLINT_TSGOLINT_PATH = path.join(
+  import.meta.dirname,
+  "node_modules/.bin",
+  process.platform === "win32" ? "tsrs-lint.cmd" : "tsrs-lint",
+);
+process.env.TSRS_LINT_RUN_EXTERNAL_CODE = "1";
 
 export default defineHopeConfig(
   {

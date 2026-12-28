@@ -10,7 +10,7 @@
 - **Vite 8** (构建工具)
 - **Tailwind CSS v4** (`@tailwindcss/vite`)
 - **MathJax 4** (LaTeX 公式渲染，通过 `vite-plugin-static-copy` 复制到 `lib/mathjax/`)
-- **TypeScript 6**
+- **TypeScript 7.1**
 - 包管理器: **pnpm**
 
 ## 目录结构
